@@ -37,6 +37,10 @@ Video vertikal yang dirender lokal di mesinmu sendiri, tanpa layanan video AI ek
 - Salinan saya: https://github.com/didinrachmadi/bebas-render-muse
 - Repo asal (paket penuh): https://github.com/dropjoin/bebas-render-muse — karya dropjoin, lisensi MIT
 
+### short-video-adaptation
+Skill buatan agen AI saya sendiri, hasil belajar dari koreksi-koreksi selama kami bikin video bareng. Isinya aturan adaptasi video pendek jadi Bahasa Indonesia yang santai dan beneran Indonesia, bukan sekadar terjemahan: subjek disebut eksplisit biar nggak ambigu, narasi tenang dan nggak tergesa-gesa, style beda tiap video, checklist muncul persis saat diucapkan, sampai format caption siap copas. Dipakai bareng skill style mana pun di atas.
+- Foldernya ada di repo ini: https://github.com/didinrachmadi/video-skills/tree/main/short-video-adaptation
+
 ## Cara pakai dasar
 
 1. Clone repo skill yang kamu mau, atau unduh ZIP-nya dari tombol hijau "Code".
